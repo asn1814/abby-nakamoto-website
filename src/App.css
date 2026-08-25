@@ -10,6 +10,8 @@
   flex-direction: column;
   gap: 26px;
   max-width: 420px;
+  /* Centre the card in #root; without this it sits against the left padding. */
+  margin-inline: auto;
 }
 
 .accent-rule {
